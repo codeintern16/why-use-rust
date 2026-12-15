@@ -14,4 +14,8 @@
 - part1:[動機撰寫](https://github.com/codeintern16/why-use-rust/issues/2)
 - part2:[專題內容撰寫](https://github.com/codeintern16/why-use-rust/issues/4)
 - part3:[專題製作心得](https://github.com/codeintern16/why-use-rust/issues/5)
-  
+
+## 實驗討論區
+
+- [實驗設計討論](https://github.com/codeintern16/why-use-rust/issues/7)
+- [arm compiler環境建制](https://github.com/codeintern16/why-use-rust/issues/3)
