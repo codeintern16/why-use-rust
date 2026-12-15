@@ -1,0 +1,6 @@
+
+this is the memory lab
+try memory_x86.c compiled by  GCC and be block by MMU
+and try memory_pico.c compiled by arm-none-eabi-gcc and see what is in the memory 0x00000000
+
+good luck
