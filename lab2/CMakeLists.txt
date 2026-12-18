@@ -14,7 +14,7 @@ endif()
 
 pico_sdk_init()
 
-add_executable(overflow_pico overflow_pico.c)
+add_executable(overflow_pico overflow_pico.cpp)
 
 target_link_libraries(overflow_pico pico_stdlib)
 
