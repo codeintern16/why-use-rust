@@ -1,10 +1,10 @@
 # Why Use Rust in IoT
 
-我們拿一塊小板子（Raspberry Pi Pico），故意對它做兩件壞事，C 和 Rust 各做一次，看反應差在哪。
+# 聽眾看這裡
 
-先說：這不是要證明哪個語言比較好，兩個都只是工具。
+我們拿一塊開發板（Raspberry Pi Pico），對它做兩件有問題的操作，C 和 Rust 各做一次，看反應差在哪。
 
-**只有 10 分鐘的話，看兩支影片就夠了**，下面四行是它們在演什麼。
+我們分成四個實驗，下面四行是它們在演什麼。
 
 ## LAB 1 — 讀不該讀的位址（C）
 
@@ -16,7 +16,7 @@
 
 [`lab2/`](lab2/)　▶ [結果影片](https://youtu.be/EBoCZ7qpzqI)
 
-程式用一個只能裝 8 個字的盒子收資料，又不檢查長度。我們算好要塞多少，把它「做完要回哪裡」的紀錄改掉，讓它跳去執行藏好的 `ala()`：燈恆亮，印出 flag。程式被控制了。
+程式陣列大小只有8，c又不檢查長度。我們算好要塞多少，把它「做完要回哪裡」的紀錄改掉，讓它跳去執行藏好的 `ala()`：燈恆亮，印出 flag。程式被控制了。
 
 ## LAB 3 — 讀不該讀的位址（Rust）
 
@@ -28,7 +28,7 @@ LAB 1 換 Rust 重做。直接讀，連編譯都過不了；加上 `unsafe`（�
 
 [`lab4/`](lab4/)　▶ [結果影片](https://youtu.be/APtPFQPEE6I)
 
-LAB 2 同一包資料，換 Rust 的程式。塞到第 9 個字，Rust 發現盒子滿了，直接讓程式停下來，跳不進 `ala()`。
+LAB 2 同一包資料，換 Rust 的程式。塞到第 9 個字，Rust 發現陣列滿了，直接讓程式停下來，跳不進 `ala()`。
 
 LAB 2 是程式被別人拿走，LAB 4 是程式自己關機。差別就這樣。
 
@@ -36,7 +36,9 @@ LAB 2 是程式被別人拿走，LAB 4 是程式自己關機。差別就這樣�
 
 簡報：[Why use Rust in IoT](https://docs.google.com/presentation/d/1hPd7bXpKgFqfwt_WGJATF_ozgW1aAP-LZeoNC6v2EBM/edit?usp=sharing)
 
-## 專案討論區
+---
+
+## 組員看這裡
 
 組員自領任務請去 [Issues](../../issues)。
 
